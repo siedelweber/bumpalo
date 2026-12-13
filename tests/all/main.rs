@@ -14,6 +14,8 @@ mod exclusive;
 #[cfg(feature = "allocator_api")]
 mod fallible_box;
 mod quickchecks;
+#[cfg(feature = "boxed")]
+mod sendable_owners;
 mod string;
 mod tests;
 mod try_alloc_try_with;
