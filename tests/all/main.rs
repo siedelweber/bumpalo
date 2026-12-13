@@ -4,6 +4,8 @@ mod alloc_with;
 mod allocation_limit;
 mod allocator_api;
 mod boxed;
+#[cfg(feature = "boxed")]
+mod boxed_unsize;
 mod capacity;
 mod check;
 mod collect_in;
